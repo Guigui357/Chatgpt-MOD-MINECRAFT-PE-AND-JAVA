@@ -25,7 +25,7 @@ public class EchoResonanceClient implements ClientModInitializer {
             MinecraftClient client = MinecraftClient.getInstance();
 
             if (client.currentScreen == null) {
-                client.setScreen(new EchoRecorderScreen());
+                client.setScreen(new EchoRecorderScreen(hitResult.getBlockPos()));
             }
 
             return ActionResult.SUCCESS;
