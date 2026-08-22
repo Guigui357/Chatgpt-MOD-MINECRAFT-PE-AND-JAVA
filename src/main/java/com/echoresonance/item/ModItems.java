@@ -6,11 +6,7 @@ import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.util.Identifier;
 
-/**
- * Registry central de itens do mod.
- * Mesmo padrão clássico (pré-1.21.2) usado em ModBlocks.
- */
-public class ModItems {
+public final class ModItems {
 
     public static final Item RESONANT_WAND = Registry.register(
             Registries.ITEM,
@@ -18,10 +14,10 @@ public class ModItems {
             new ResonantWandItem(new Item.Settings().maxCount(1))
     );
 
-    /**
-     * Força o carregamento estático da classe a partir de
-     * EchoResonance.onInitialize().
-     */
+    private ModItems() {
+    }
+
     public static void initialize() {
+        EchoResonance.LOGGER.info("Registrando itens do EchoResonance");
     }
 }
