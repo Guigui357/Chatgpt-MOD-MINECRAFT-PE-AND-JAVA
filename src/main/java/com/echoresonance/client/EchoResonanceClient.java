@@ -1,6 +1,6 @@
 package com.echoresonance;
 
-import com.echoresonance.client.screen.EchoRecorderScreen;
+import com.echoresonance.screen.EchoRecorderScreen;
 import com.echoresonance.item.ModItems;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.event.player.UseBlockCallback;
