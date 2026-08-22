@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "echoresonance",
+  "version": "${version}",
+  "name": "Echo Resonance",
+  "description": "Teach machines to remember sequences of actions, and watch them repeat.",
+  "authors": [
+    "Echo Developer"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.echoresonance.EchoResonance"
+    ],
+    "client": [
+      "com.echoresonance.client.EchoResonanceClient"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "fabric-api": "*",
+    "minecraft": "1.21.1",
+    "java": ">=21"
+  }
+}
